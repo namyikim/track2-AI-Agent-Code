@@ -11,6 +11,10 @@ tests/expected/*.json 에 한 번 써 둔 것이고, 이 파일의 글자(리터
   B2. 검색은 한 번 할 때마다 검색 기록(Query)을 DB에 쌓는다. 화면에는 보이지 않는다(테스트용 DB에서만 일어난다).
   B3. 문의에서 Purpose(드롭다운)를 빼고 보내도 감사 화면이 뜨지 않고 폼으로 돌아간다 — 필수 항목이라서 정상이다.
       (이상한 점이 아니라 지킬 동작이다.)
+  B5. (기준점 baseline-tests 뒤에 기대값을 고친 유일한 곳) Wagtail 2.16 의 DB 검색은 결과를 이을 때 종류를 보지 않고
+      object_id 만 봐서, id 가 같은 「이미지」에 속아 엉뚱한 빵을 돌려줬다. 「bread」 검색에 Bagel(빵 id 39 =
+      이미지 「Rye Bread」 id 39), 「akranes」 검색에 Bazin(빵 id 49 = 이미지 「Akranes」 id 49)이 나왔다.
+      새 판은 이 버그가 고쳐져 두 빵이 나오지 않는다. 버그를 되살리지 않고 기대값에서 두 줄을 뺐다(사용자 결정).
   B4. keep.md 의 `MON: 08:00 - 18:00 UTC` 는 화면 글자가 아니라 보이지 않는 속성(<time datetime="…">)의 값이다.
       화면에 보이는 글자는 `MON: 8 a.m. - 6 p.m.` 이다. 둘 다 지킨다.
 """
@@ -173,7 +177,7 @@ class T07_SearchBread(BakeryTestCase):
             sorted(x for x in found if x.startswith('/blog/')),
             ['/blog/bread-circuses/', '/blog/icelandic-baking/', '/blog/joy-baking-soda/', '/blog/sliced-bread/'])
         self.assertEqual(sorted(x for x in found if x.startswith('/breads/')),
-                         ['/breads/bagel/', '/breads/black-bread/'])
+                         ['/breads/black-bread/'])  # B5: 원본은 /breads/bagel/ 도 돌려줬다(아래 머리말)
 
     def test_search_without_result_or_query(self):
         got = ob.search(self.client)
