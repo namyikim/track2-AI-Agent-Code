@@ -1,0 +1,10 @@
+{
+ "button_found": true,
+ "button_toggle": "collapse",
+ "button_text": "Toggle navigation",
+ "menu_target_exists": true,
+ "scripts": [
+  "/static/js/jquery-1.12.4.min.js",
+  "/static/js/bootstrap.min.js"
+ ]
+}

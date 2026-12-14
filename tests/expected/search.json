@@ -1,0 +1,183 @@
+{
+ "bread": {
+  "status": 200,
+  "lines": [
+   "Search results",
+   "You searched for “bread”",
+   "Bread Bagel",
+   "Bread Black bread",
+   "Blog post: Bread and Circuses",
+   "Blog post: The Great Icelandic Baking Show",
+   "Blog post: The Joy of (Baking) Soda",
+   "Blog post: The Greatest Thing Since Sliced Bread"
+  ],
+  "links": [
+   [
+    "Bagel",
+    "/breads/bagel/"
+   ],
+   [
+    "Black bread",
+    "/breads/black-bread/"
+   ],
+   [
+    "Bread and Circuses",
+    "/blog/bread-circuses/"
+   ],
+   [
+    "The Great Icelandic Baking Show",
+    "/blog/icelandic-baking/"
+   ],
+   [
+    "The Joy of (Baking) Soda",
+    "/blog/joy-baking-soda/"
+   ],
+   [
+    "The Greatest Thing Since Sliced Bread",
+    "/blog/sliced-bread/"
+   ]
+  ]
+ },
+ "zzzzqq": {
+  "status": 200,
+  "lines": [
+   "Search results",
+   "No results found"
+  ],
+  "links": []
+ },
+ "akranes": {
+  "status": 200,
+  "lines": [
+   "Search results",
+   "You searched for “akranes”",
+   "Bread Bazin",
+   "Location: Akranes"
+  ],
+  "links": [
+   [
+    "Bazin",
+    "/breads/bazin/"
+   ],
+   [
+    "Akranes",
+    "/locations/akranes/"
+   ]
+  ]
+ },
+ "hof": {
+  "status": 200,
+  "lines": [
+   "Search results",
+   "You searched for “hof”",
+   "Location: Hof"
+  ],
+  "links": [
+   [
+    "Hof",
+    "/locations/new-york/"
+   ]
+  ]
+ },
+ "höfn": {
+  "status": 200,
+  "lines": [
+   "Search results",
+   "You searched for “höfn”",
+   "Location: Höfn"
+  ],
+  "links": [
+   [
+    "Höfn",
+    "/locations/hofn/"
+   ]
+  ]
+ },
+ "hofn": {
+  "status": 200,
+  "lines": [
+   "Search results",
+   "You searched for “hofn”",
+   "Location: Höfn"
+  ],
+  "links": [
+   [
+    "Höfn",
+    "/locations/hofn/"
+   ]
+  ]
+ },
+ "reykjavik": {
+  "status": 200,
+  "lines": [
+   "Search results",
+   "You searched for “reykjavik”",
+   "Location: Reykjavik"
+  ],
+  "links": [
+   [
+    "Reykjavik",
+    "/locations/reykjavik/"
+   ]
+  ]
+ },
+ "selfoss": {
+  "status": 200,
+  "lines": [
+   "Search results",
+   "You searched for “selfoss”",
+   "Location: Selfoss"
+  ],
+  "links": [
+   [
+    "Selfoss",
+    "/locations/wellington/"
+   ]
+  ]
+ },
+ "vik": {
+  "status": 200,
+  "lines": [
+   "Search results",
+   "You searched for “vik”",
+   "Location: Vik"
+  ],
+  "links": [
+   [
+    "Vik",
+    "/locations/london/"
+   ]
+  ]
+ },
+ "new york": {
+  "status": 200,
+  "lines": [
+   "Search results",
+   "No results found"
+  ],
+  "links": []
+ },
+ "london": {
+  "status": 200,
+  "lines": [
+   "Search results",
+   "No results found"
+  ],
+  "links": []
+ },
+ "wellington": {
+  "status": 200,
+  "lines": [
+   "Search results",
+   "No results found"
+  ],
+  "links": []
+ },
+ "(no q)": {
+  "status": 200,
+  "lines": [
+   "Search results",
+   "You didn’t search for anything!"
+  ]
+ }
+}
